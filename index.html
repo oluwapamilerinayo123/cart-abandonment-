@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart Abandonment Dashboard</title>
+    <link rel="stylesheet" href="index.css" />
+    <!-- Google Material Icons -->
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app-container">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-content">
+          <div class="header-left">
+            <div class="logo">
+              <span class="material-icons logo-icon">shopping_cart</span>
+            </div>
+            <div class="header-text">
+              <h1>Cart Abandonment Dashboard</h1>
+              <p class="header-subtitle">
+                Monitor and recover abandoned shopping carts
+              </p>
+            </div>
+          </div>
+          <div class="header-actions">
+            <button class="btn btn-primary" id="exportBtn">
+              <span class="material-icons icon">file_download</span>
+              <p class="btn-text">Export</p>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Stats Bar -->
+      <div class="stats-bar">
+        <div class="stat-card">
+          <div class="stat-content">
+            <div class="stat-info">
+              <p class="stat-label">Total Abandoned Carts</p>
+              <p class="stat-value" id="totalCarts">248</p>
+            </div>
+            <div class="stat-icon stat-icon-orange">
+              <span class="material-icons">shopping_cart</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-content">
+            <div class="stat-info">
+              <p class="stat-label">Total Cart Value</p>
+              <p class="stat-value" id="totalValue">$42,850</p>
+            </div>
+            <div class="stat-icon stat-icon-green">
+              <span class="material-icons">attach_money</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-content">
+            <div class="stat-info">
+              <p class="stat-label">Recovery Rate</p>
+              <p class="stat-value" id="recoveryRate">24.5%</p>
+            </div>
+            <div class="stat-icon stat-icon-blue">
+              <span class="material-icons">trending_up</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-content">
+            <div class="stat-info">
+              <p class="stat-label">Emails Sent</p>
+              <p class="stat-value" id="emailsSent">186</p>
+            </div>
+            <div class="stat-icon stat-icon-purple">
+              <span class="material-icons">email</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Content -->
+      <div class="main-content">
+        <!-- Filters and Cart List -->
+        <div class="cart-list-sidebar">
+          <!-- Filter Bar -->
+          <div class="filter-bar">
+            <div class="search-wrapper">
+              <span class="material-icons search-icon">search</span>
+              <input
+                type="text"
+                class="search-input"
+                placeholder="Search by customer name or email..."
+                id="searchInput"
+              />
+            </div>
+            <div class="filter-controls">
+              <select class="filter-select" id="statusFilter">
+                <option value="all">All Status</option>
+                <option value="pending">Pending</option>
+                <option value="email-sent">Email Sent</option>
+                <option value="email-opened">Email Opened</option>
+                <option value="recovered">Recovered</option>
+              </select>
+              <select class="filter-select" id="timeFilter">
+                <option value="all">All Time</option>
+                <option value="today">Today</option>
+                <option value="week">This Week</option>
+                <option value="month">This Month</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Cart List -->
+          <div class="cart-list" id="cartList">
+            <!-- Cart items will be dynamically populated -->
+          </div>
+        </div>
+
+        <!-- Cart Detail View -->
+        <div class="cart-detail-main" id="cartDetailMain">
+          <div class="cart-detail" id="cartDetail">
+            <div class="empty-state">
+              <span class="material-icons empty-icon">shopping_cart</span>
+              <p class="empty-text">Select a cart to view details</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
