@@ -182,6 +182,22 @@ header {
   box-shadow: var(--shadow);
 }
 
+.table-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: normal;
+}
+
+.table-container {
+  gap: var(--spacing-md);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: normal;
+}
 /* ===================== MEDIA QUERIES ===================== */
 @media (max-width: 1024px) {
   header {
